@@ -1,0 +1,20 @@
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Instaladores y binarios grandes
+# Los .exe de las apps van en GitHub Releases, NO en el repositorio
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.zip
+
+# Temporales
+*.tmp
+*.log
